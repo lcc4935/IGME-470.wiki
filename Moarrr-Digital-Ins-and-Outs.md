@@ -2,4 +2,4 @@ I have a switch that turns on a red led. This was made with the non-simplified m
 
 There was not a lot of difficulties I came across. The biggest hurdle was figuring out where to place the new additions on the board. I did not change the code much, other than adding the new additions, so I just needed to figure out the numbers that the input and outputs were.
 
-![](file:///C:/Users/Lauren/Desktop/thirdYearSpringHw/IGME470/images/1_noLight.jpeg)
+`[[file:///C:/Users/Lauren/Desktop/thirdYearSpringHw/IGME470/images/1_noLight.jpeg|ALT TEXT]]`
