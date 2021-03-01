@@ -10,6 +10,10 @@ The light bounces from light to light when the button is hit. The other button s
 The only issue I came across was that I have no indication that the timing was off other than the lights just shutting off.
 
 ***
+# Process
+I started with the idea of having the light jump to multiple leds with a delay. I then added the buttons to have the two inputs. I then decided that one button would make the leds go down the line. Once I had that working I thought of the game. Once I had the game idea in mind I coded the other button to have the light sent back in the other direction.
+
+***
 # Video and Image
 ![Starting Image](https://people.rit.edu/lcc4935/470/images/blinkProject.jpg)
 [Video](https://people.rit.edu/lcc4935/470/images/blinkVideo.mp4)
