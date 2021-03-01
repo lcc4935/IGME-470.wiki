@@ -2,15 +2,15 @@
 My goal in this project is to have the user send the light back the other way and try to time it so it is the same time gap as the light is bouncing.
 
 ***
-# Summary
+## Summary
 The light bounces from light to light when the button is hit. The other button sends the light the other way. The goal is to figure out the timing and hit the button, sending the light back, the other way while maintaining the time gap.
 
 ***
-# Issues
+## Issues
 The only issue I came across was that I have no indication that the timing was off other than the lights just shutting off.
 
 ***
-# Process
+## Process
 I started with the idea of having the light jump to multiple leds with a delay. I then added the buttons to have the two inputs. I then decided that one button would make the leds go down the line. Once I had that working I thought of the game. Once I had the game idea in mind I coded the other button to have the light sent back in the other direction.
 
 ***
