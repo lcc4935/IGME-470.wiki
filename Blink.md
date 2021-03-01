@@ -16,6 +16,7 @@ I started with the idea of having the light jump to multiple leds with a delay. 
 ***
 # Video and Image
 ![Starting Image](https://people.rit.edu/lcc4935/470/images/blinkProject.jpg)
+![Fritz](https://people.rit.edu/lcc4935/470/images/blinkFritz.png)
 [Video](https://people.rit.edu/lcc4935/470/images/blinkVideo.mp4)
 
 ***
