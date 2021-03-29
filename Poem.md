@@ -144,110 +144,110 @@ Fritz
 >    }
 
 ## p5JS
+    
+>     /* WM Harris  3.9.2021  prep 470
+>     * visualize values from mic & knock sensor
+>     * graph mic magnitudes.
+>     * knock triggers random color change.
 
-> /* WM Harris  3.9.2021  prep 470
-> * visualize values from mic & knock sensor
-> * graph mic magnitudes.
-> * knock triggers random color change.
+>     * Adapted from Starter code copy/pasted
+>     * from p5.serial App by Shawn Van Every
+>     * https://github.com/p5-serial/p5.serialport
+>     * p5.serial library linked from index.html
+>     */
 
-> * Adapted from Starter code copy/pasted
-> * from p5.serial App by Shawn Van Every
-> * https://github.com/p5-serial/p5.serialport
-> * p5.serial library linked from index.html
-> */
+>     /* Global variables */
+>     let serial; //serial port object
+>     let latestData = "waiting for data";
+>     let knockColor = "red"; //will change on knock
 
-> /* Global variables */
-> let serial; //serial port object
-> let latestData = "waiting for data";
-> let knockColor = "red"; //will change on knock
+>     //wmh additions
+>     let canvasX = 0; //current graph X
 
-> //wmh additions
-> let canvasX = 0; //current graph X
+>     function setup() {
+>       createCanvas(300, 500);
+>       noStroke();
+>       background("black");
 
-> function setup() {
->   createCanvas(300, 500);
->   noStroke();
->   background("black");
+>       serial = new p5.SerialPort();
 
->   serial = new p5.SerialPort();
+>       serial.list();
+>       serial.open('COM3');
 
->   serial.list();
->   serial.open('COM3');
+>       /* Specify callback fcns for serial events */
+>       serial.on('connected', serverConnected);
+>       serial.on('list', gotList);
+>       serial.on('data', gotData);
+>      serial.on('error', gotError);
+>       serial.on('open', gotOpen);
+>       serial.on('close', gotClose);
+>     }
 
->   /* Specify callback fcns for serial events */
->   serial.on('connected', serverConnected);
->   serial.on('list', gotList);
->   serial.on('data', gotData);
->   serial.on('error', gotError);
->   serial.on('open', gotOpen);
->   serial.on('close', gotClose);
-> }
+>     function draw() {
 
-> function draw() {
+>       //Is this a mic reading?
+>       if (latestData.includes("m")) {
+>         //very rough viz of x,y,z as 3 graphs
+>         let [, v] = latestData.split(" ");
+>         v = map(v, 0, 50, 0, height - 60);
+>         //draw them
+>         fill("black");
+>         rect(canvasX, 40, 5, height);
+>         fill(knockColor);
+>         //rect(canvasX, 500, 4, -v);
+>         //arc(canvasX, 500, v, v, 0, PI*2, OPEN);
+>         ellipse(canvasX, 500 - v, 2, 2);
 
->   //Is this a mic reading?
->   if (latestData.includes("m")) {
->     //very rough viz of x,y,z as 3 graphs
->     let [, v] = latestData.split(" ");
->     v = map(v, 0, 50, 0, height - 60);
->     //draw them
->     fill("black");
->     rect(canvasX, 40, 5, height);
->     fill(knockColor);
->     //rect(canvasX, 500, 4, -v);
->     //arc(canvasX, 500, v, v, 0, PI*2, OPEN);
->     ellipse(canvasX, 500 - v, 2, 2);
-
->     //move to next line, with wrapping
->     canvasX = (canvasX + 1) % (width - 4);
->   } else if (latestData.includes("K")) {
+>         //move to next line, with wrapping
+>         canvasX = (canvasX + 1) % (width - 4);
+>       } else if (latestData.includes("K")) {
 >     
->     if (knockColor == "red") {
->       knockColor = "blue";
->     }
->     else if (knockColor == "blue") {
->       knockColor = "green";
->     }
->     else if (knockColor == "green") {
->       knockColor = "red";
->     }
+>         if (knockColor == "red") {
+>           knockColor = "blue";
+>         }
+>         else if (knockColor == "blue") {
+>           knockColor = "green";
+>         }
+>         else if (knockColor == "green") {
+>           knockColor = "red";
+>         }
 >     
->     console.log("knock, " + knockColor);
->   }
+>         console.log("knock, " + knockColor);
+>       }
 >   
->   //console.log(latestData);
+>       //console.log(latestData);
 >   
-> }
+>     }
 
-> function gotData() {
->   let currentString = serial.readLine();
->   trim(currentString);
->   if (!currentString) return;
->   //console.log(currentString);
->   latestData = currentString;
-> }
+>     function gotData() {
+>       let currentString = serial.readLine();
+>       trim(currentString);
+>       if (!currentString) return;
+>       //console.log(currentString);
+>       latestData = currentString;
+>     }
 
-> function serverConnected() {
->   print("Connected to Server");
-> }
+>     function serverConnected() {
+>       print("Connected to Server");
+>     }
 
-> function gotList(thelist) {
->   print("List of Serial Ports:");
+>     function gotList(thelist) {
+>       print("List of Serial Ports:");
 
->   for (let i = 0; i < thelist.length; i++) {
->     print(i + " " + thelist[i]);
->   }
-> }
+>       for (let i = 0; i < thelist.length; i++) {
+>         print(i + " " + thelist[i]);
+>       }
+>     }
 
-> function gotOpen() {
->   print("Serial Port is Open");
-> }
+>     function gotOpen() {
+>       print("Serial Port is Open");
+>     }
 
-> function gotClose() {
->   print("Serial Port is Closed");
->   latestData = "Serial Port is Closed";
-> }
+>     function gotClose() {
+>       print("Serial Port is Closed");
+>       latestData = "Serial Port is Closed";
+>     }
 
-> function gotError(theerror) {
->   print(theerror);
-> }
+>     function gotError(theerror) {
+>       print(theerror);
+>     }
