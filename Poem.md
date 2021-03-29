@@ -149,31 +149,31 @@ Fritz
 >     * visualize values from mic & knock sensor
 >     * graph mic magnitudes.
 >     * knock triggers random color change.
-
+>    
 >     * Adapted from Starter code copy/pasted
 >     * from p5.serial App by Shawn Van Every
 >     * https://github.com/p5-serial/p5.serialport
 >     * p5.serial library linked from index.html
 >     */
-
+>    
 >     /* Global variables */
 >     let serial; //serial port object
 >     let latestData = "waiting for data";
 >     let knockColor = "red"; //will change on knock
-
+>    
 >     //wmh additions
 >     let canvasX = 0; //current graph X
-
+>    
 >     function setup() {
 >       createCanvas(300, 500);
 >       noStroke();
 >       background("black");
-
+>    
 >       serial = new p5.SerialPort();
-
+>    
 >       serial.list();
 >       serial.open('COM3');
-
+>    
 >       /* Specify callback fcns for serial events */
 >       serial.on('connected', serverConnected);
 >       serial.on('list', gotList);
@@ -182,9 +182,9 @@ Fritz
 >       serial.on('open', gotOpen);
 >       serial.on('close', gotClose);
 >     }
-
+>    
 >     function draw() {
-
+>    
 >       //Is this a mic reading?
 >       if (latestData.includes("m")) {
 >         //very rough viz of x,y,z as 3 graphs
@@ -197,7 +197,7 @@ Fritz
 >         //rect(canvasX, 500, 4, -v);
 >         //arc(canvasX, 500, v, v, 0, PI*2, OPEN);
 >         ellipse(canvasX, 500 - v, 2, 2);
-
+>    
 >         //move to next line, with wrapping
 >         canvasX = (canvasX + 1) % (width - 4);
 >       } else if (latestData.includes("K")) {
@@ -218,7 +218,7 @@ Fritz
 >       //console.log(latestData);
 >   
 >     }
-
+>    
 >     function gotData() {
 >       let currentString = serial.readLine();
 >       trim(currentString);
@@ -226,28 +226,28 @@ Fritz
 >       //console.log(currentString);
 >       latestData = currentString;
 >     }
-
+>    
 >     function serverConnected() {
 >       print("Connected to Server");
 >     }
-
+>    
 >     function gotList(thelist) {
 >       print("List of Serial Ports:");
-
+>    
 >       for (let i = 0; i < thelist.length; i++) {
 >         print(i + " " + thelist[i]);
 >       }
 >     }
-
+>    
 >     function gotOpen() {
 >       print("Serial Port is Open");
 >     }
-
+>    
 >     function gotClose() {
 >       print("Serial Port is Closed");
 >       latestData = "Serial Port is Closed";
 >     }
-
+>    
 >     function gotError(theerror) {
 >       print(theerror);
 >     }
