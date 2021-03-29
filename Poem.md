@@ -27,7 +27,8 @@ Fritz
 
 ![Fritz](https://people.rit.edu/lcc4935/470/images/poemFritz.png)
 
-[Video](https://people.rit.edu/lcc4935/470/images/poemVideo.mp4)
+[Physical Video](https://people.rit.edu/lcc4935/470/images/poemVideo.mp4)
+[p5js Video](https://people.rit.edu/lcc4935/470/images/poemP5.mp4)
 
 ***
 # Code
