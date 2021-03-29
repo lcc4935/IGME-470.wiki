@@ -48,7 +48,9 @@ Arduino:
 >    */
 >    
 >    /* Global variables */
->    const int ledPinRed = 2;      // LED connected to digital pin 2-4
+>
+>    // LED connected to digital pin 2-4
+>    const int ledPinRed = 2;
 >    const int ledPinBlue = 3;
 >    const int ledPinGreen = 4;
 >    const int knockSensor = A2; // the piezo is connected to analog pin 0
