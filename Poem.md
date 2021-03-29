@@ -49,36 +49,35 @@ Arduino:
 >    
 >      /* Global variables */
 >
->      // LED connected to digital pin 2-4
->      const int ledPinRed = 2;
+>      const int ledPinRed = 2;   // LED connected to digital pin 2-4
 >      const int ledPinBlue = 3;
 >      const int ledPinGreen = 4;
 >      const int knockSensor = A2; // the piezo is connected to analog pin 0
 >      const int mic = A3; // the piezo is connected to analog pin 0
 >    
->    const int threshold = 70;  // threshold value for detected vibration is a knock
+>      const int threshold = 70;  // threshold value for detected vibration is a knock
 >    
->    unsigned long lastKnockTime = 0;  // the last time the knock sensor was read
->    unsigned long knockDelay = 10;    // time between knock sensor readings
+>      unsigned long lastKnockTime = 0;  // the last time the knock sensor was read
+>      unsigned long knockDelay = 10;    // time between knock sensor readings
 >    
->    int sensorReading = 0;      // variable to store the value read from the sensor pin
->    int ledRedState = LOW;         // variable used to store the last LED status, to toggle the light
->    int ledBlueState = LOW;
->    int ledGreenState = LOW;
+>      int sensorReading = 0;      // variable to store the value read from the sensor pin
+>      int ledRedState = LOW;         // variable used to store the last LED status, to toggle the light
+>      int ledBlueState = LOW;
+>      int ledGreenState = LOW;
 >    
->    int color = 2;
+>      int color = 2;
 >    
->    void setup() {
->      pinMode(ledPinRed, OUTPUT); // declare the ledPinBlue as as OUTPUT
->      pinMode(ledPinBlue, OUTPUT);
->      pinMode(ledPinGreen, OUTPUT);
->      Serial.begin(9600);       // use the serial port
->    }
+>      void setup() {
+>        pinMode(ledPinRed, OUTPUT); // declare the ledPinBlue as as OUTPUT
+>        pinMode(ledPinBlue, OUTPUT);
+>        pinMode(ledPinGreen, OUTPUT);
+>        Serial.begin(9600);       // use the serial port
+>      }
 >    
->    void loop() {
->      // read the mic and always send it to computer:
->      //Serial.print("mic "); //prefix to distinguish from knock
->      //Serial.println(analogRead(mic));
+>      void loop() {
+>        // read the mic and always send it to computer:
+>        //Serial.print("mic "); //prefix to distinguish from knock
+>        //Serial.println(analogRead(mic));
 >    
 >      // If it is time, read knock sensor and store it:
 >      if (millis() - lastKnockTime > knockDelay) {
