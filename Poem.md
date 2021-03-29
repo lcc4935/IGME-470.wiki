@@ -18,15 +18,17 @@ I started with what we did in class on p5js; set up the p5js starter code and ha
 First Step
 
 ![First Step](https://people.rit.edu/lcc4935/470/images/poemStage1.jpg)
+
 When I started to code the Arduino
 
 ![Arduino Coding Began](https://people.rit.edu/lcc4935/470/images/poemLed.jpg)
+
 Fritz
 
 ![Fritz](https://people.rit.edu/lcc4935/470/images/poemFritz.png)
-Video
 
 [Video](https://people.rit.edu/lcc4935/470/images/poemVideo.mp4)
+
 ***
 # Code
 
