@@ -22,7 +22,7 @@ When I started to code the Arduino
 Fritz
 ![Fritz](https://people.rit.edu/lcc4935/470/images/poemFritz.png)
 Video
-
+[Video](https://people.rit.edu/lcc4935/470/images/poemVideo.mp4)
 ***
 # Code
 
