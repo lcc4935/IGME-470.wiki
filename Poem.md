@@ -143,7 +143,7 @@ Fritz
 >      }
 >    }
 
-## p5JS
+## p5js
     
 >     /* WM Harris  3.9.2021  prep 470
 >     * visualize values from mic & knock sensor
