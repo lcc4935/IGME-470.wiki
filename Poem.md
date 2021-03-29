@@ -45,16 +45,16 @@ Arduino:
 >      - negative connection of the piezo attached to ground
 >      - 1 megohm resistor attached from analog in 0 to ground
 >      http://www.arduino.cc/en/Tutorial/Knock
->    */
+>      */
 >    
->    /* Global variables */
+>      /* Global variables */
 >
->    // LED connected to digital pin 2-4
->    const int ledPinRed = 2;
->    const int ledPinBlue = 3;
->    const int ledPinGreen = 4;
->    const int knockSensor = A2; // the piezo is connected to analog pin 0
->    const int mic = A3; // the piezo is connected to analog pin 0
+>      // LED connected to digital pin 2-4
+>      const int ledPinRed = 2;
+>      const int ledPinBlue = 3;
+>      const int ledPinGreen = 4;
+>      const int knockSensor = A2; // the piezo is connected to analog pin 0
+>      const int mic = A3; // the piezo is connected to analog pin 0
 >    
 >    const int threshold = 70;  // threshold value for detected vibration is a knock
 >    
