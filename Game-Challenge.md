@@ -2,7 +2,7 @@
 * Carson Lampila
 * Mililani Rosare
 * Andy Huang Ling
-* Lauren Casale(me)
+* Lauren Casale (me)
 
 ***
 
