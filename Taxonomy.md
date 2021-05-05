@@ -15,9 +15,9 @@ Emotions:
 * After: Happy or Sad depending on the outcome
 
 Colors:
-Approaching: Full on screen, none on board
-During: Full on screen, light timer on board, light onboard spinner
-After: Full on screen, none on board
+> Approaching: Full on screen, none on board
+> During: Full on screen, light timer on board, light onboard spinner
+> After: Full on screen, none on board
 
 Time/Speed:
 Approaching: Timer starting
