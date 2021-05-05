@@ -4,18 +4,15 @@ My project idea is a color changing game. The idea is that on the screen a color
 # Taxonomies
 
 Motivation:
-
-Approaching: Interesting game concept
-
-During: Wanting to get it correct within the timer
-
-After: Seeing the success on the screen
+* Approaching: Interesting game concept
+* During: Wanting to get it correct within the timer
+* After: Seeing the success on the screen
 
 
 Emotions:
-Approaching: Excited
-During: Adrenaline
-After: Happy or Sad depending on the outcome
+* Approaching: Excited
+* During: Adrenaline
+* After: Happy or Sad depending on the outcome
 
 Colors:
 Approaching: Full on screen, none on board
