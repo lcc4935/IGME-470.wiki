@@ -15,26 +15,26 @@ Emotions:
 * After: Happy or Sad depending on the outcome
 
 Colors:
-> Approaching: Full on screen, none on board
-> During: Full on screen, light timer on board, light onboard spinner
-> After: Full on screen, none on board
+* Approaching: Full on screen, none on board
+* During: Full on screen, light timer on board, light onboard spinner
+* After: Full on screen, none on board
 
 Time/Speed:
-Approaching: Timer starting
-During: Seconds to complete task
-After: Brief break to show success or failure
+A* pproaching: Timer starting
+* During: Seconds to complete task
+* After: Brief break to show success or failure
 
 ***
 # Meaning Rating
 
 Accomplishment: 10
-The main point of the game is to get it correctly in the timeframe
+* The main point of the game is to get it correctly in the timeframe
 
 Beauty: 7
-It is color based, but not a lot of variety in the colors
+* It is color based, but not a lot of variety in the colors
 
 Redemption: 4
-Getting to go again even if you fail
+* Getting to go again even if you fail
 
 Validation: 6
-Seeing the color you selected at the end of the timer/selection to see if it is correct or wasn't
+* Seeing the color you selected at the end of the timer/selection to see if it is correct or wasn't
