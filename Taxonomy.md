@@ -4,9 +4,13 @@ My project idea is a color changing game. The idea is that on the screen a color
 # Taxonomies
 
 Motivation:
+
 Approaching: Interesting game concept
+
 During: Wanting to get it correct within the timer
+
 After: Seeing the success on the screen
+
 
 Emotions:
 Approaching: Excited
