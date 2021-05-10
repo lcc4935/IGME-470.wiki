@@ -4,7 +4,7 @@ The goal of this is to be an interactive game with a potato. It is frustrating a
 ***
 
 # Summary
-When you hit the button the white led flashes. Depending on the umber of flashes, that is the color you are trying to get from the potato. 1-red, 2-yellow, 3-green, 4-blue. The goal is to hold this color for a bit as it is difficult yo remain on yellow and green for very long. The more pressure/ surface area you hold on the potato will increase the lights, so less pressure for red and more for blue. It is client server, so the information from the potato is sent to the colors.
+When you hit the button, the white led flashes. Depending on the number of flashes, that is the color you are trying to get from the potato. 1-red, 2-yellow, 3-green, 4-blue. The goal is to hold this color for a bit as it is difficult to remain on yellow and green for very long. The more pressure/ surface area/ closer to the wire you hold on the potato will increase the lights, so less pressure for red and more for blue. It is client server, so the information from the potato is sent to the colors.
 
 ***
 
