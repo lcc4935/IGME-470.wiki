@@ -18,6 +18,7 @@ Links to my google search results: [Random()](https://www.arduino.cc/reference/e
 # Photos
 ![Photo of all the Wires](https://people.rit.edu/lcc4935/470/images/potatoWires.jpg)
 ![Photo with Paper Coverings](https://people.rit.edu/lcc4935/470/images/potatoPhoto.jpg)
+
 [Video of Project](https://people.rit.edu/lcc4935/470/images/potatoVideo.mp4)
 
 ***
